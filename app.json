@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "macrozone",
-    "slug": "macrozone",
+    "slug": "marcro-zone-tutorial",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "22209248-1742-42d0-a12e-2cf5caad2ec1"
+      }
+    },
+    "owner": "dudeguythethirds-team"
   }
 }
